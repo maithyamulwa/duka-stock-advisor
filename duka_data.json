@@ -1,0 +1,10 @@
+[
+  {
+    "name": "sugar",
+    "stock": 12,
+    "threshold": 1,
+    "sales": [
+      23
+    ]
+  }
+]
